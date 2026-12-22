@@ -2,11 +2,11 @@
 
 Настраиваемый прицел поверх игр и приложений для **Windows x64**. Выберите готовый пресет или соберите свой прицел и сохраните его для конкретной игры.
 
-**[Скачать VibeCrosshair.exe](https://github.com/fclean26-source/VibeCrosshair-Releases/releases/latest/download/VibeCrosshair.exe)** · [Все версии и изменения](https://github.com/fclean26-source/VibeCrosshair-Releases/releases)
+**[Скачать установщик для Windows x64](https://github.com/fclean26-source/VibeCrosshair-Releases/releases/latest/download/VibeCrosshair-Setup.exe)** · [Все версии и изменения](https://github.com/fclean26-source/VibeCrosshair-Releases/releases)
 
 ## Быстрый старт
 
-1. Сохраните `VibeCrosshair.exe` в отдельную папку и запустите его.
+1. Запустите `VibeCrosshair-Setup.exe` и нажмите **Установить**. Ярлык появится в меню «Пуск». При желании добавьте его и на рабочий стол.
 2. На вкладке **Прицел** выберите форму, настройте размер, цвет и прозрачность. Результат сразу виден в предпросмотре.
 3. На вкладке **Экран** выберите, где показывать прицел — во всех приложениях или только в выбранном окне.
 
